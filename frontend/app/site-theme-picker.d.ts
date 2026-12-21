@@ -1,4 +1,4 @@
-// The elements site-shell (akshayDev17/site-themes, shell/) gives meaning to:
+// The elements site-shell (akshaydev17-portfolio-apps/site-themes, shell/) gives meaning to:
 // <site-theme-picker>, the shared theme picker, a custom element defined by
 // site-shell's /_site/<build>/site.js; and <site-slot>, which site-shell's
 // compose() fills as the page streams out (README, "What compose() adds").

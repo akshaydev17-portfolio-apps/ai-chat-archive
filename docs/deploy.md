@@ -121,7 +121,7 @@ was solved with a placeholder `generateStaticParams` plus that rewrite, not by
 changing the URL.
 
 **The shared site theme: site-shell.** The frontend Worker binds the Worker
-`site-shell` (`akshayDev17/site-themes`, `shell/`) as `SHELL` and passes every
+`site-shell` (`akshaydev17-portfolio-apps/site-themes`, `shell/`) as `SHELL` and passes every
 200 HTML page through its `compose()`, which inserts the theme's boot script and
 tokens right after `<meta charset>`, and fills the masthead's
 `<site-slot name="site-path">` with the site row and trail (app `chat`, with each
@@ -387,7 +387,7 @@ repository, as it gives access to deploy Workers on your account."
   and fallback, tokens only in the fallback) and the site-shell contract: the
   static export served by
   `wrangler dev` with
-  `akshayDev17/site-themes` `main`'s site-shell (`npm run test:shell`), each
+  `akshaydev17-portfolio-apps/site-themes` `main`'s site-shell (`npm run test:shell`), each
   page also loaded in headless Chrome, which must hydrate with no console error,
   upgrade `<site-theme-picker>` and keep the composed site row and trail (AI
   Digest current, one line of 44 px targets that scrolls sideways on a portrait

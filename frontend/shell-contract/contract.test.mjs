@@ -1,7 +1,7 @@
 // The frontend Worker against the real site-shell, in local workerd: each test
 // is one `wrangler dev` session over the static export, with no Cloudflare
 // account. It needs the export (`npm run build`, which writes out/) and a
-// checkout of akshayDev17/site-themes:
+// checkout of akshaydev17-portfolio-apps/site-themes:
 //
 //   SITE_THEMES_DIR=/path/to/site-themes npm run test:shell
 import assert from 'node:assert/strict';
@@ -56,7 +56,7 @@ let listedApps;
 // forwarded prefix.
 let assetBase;
 before(async () => {
-  assert.ok(siteThemes, 'set SITE_THEMES_DIR to a checkout of akshayDev17/site-themes');
+  assert.ok(siteThemes, 'set SITE_THEMES_DIR to a checkout of akshaydev17-portfolio-apps/site-themes');
   assert.ok(existsSync(SHELL), `no site-shell config at ${SHELL}`);
   assert.ok(existsSync(join(out, 'chat-archives.html')), 'no static export: run `npm run build` first');
   build = JSON.parse(readFileSync(join(siteThemes, 'shell/generated/build.json'), 'utf8'));

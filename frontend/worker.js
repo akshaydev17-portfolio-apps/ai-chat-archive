@@ -12,7 +12,7 @@
  * the `_next/*` chunks and `vendors/*` marks.
  *
  * Every HTML page then passes through site-shell (the `SHELL` service binding,
- * akshayDev17/site-themes `shell/`), which adds the shared site theme to the
+ * akshaydev17-portfolio-apps/site-themes `shell/`), which adds the shared site theme to the
  * page's <head> as it streams out. `/chat-archives/_site/*` and `/_site/*`
  * forward to site-shell's own files (its picker script). In production the zone
  * routes `/_site/*` to site-shell directly, so this Worker sees it only under

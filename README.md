@@ -255,7 +255,7 @@ cd frontend && npx tsc --noEmit && npm run build:check
 
 # the Worker: unit tests; then, on the static export in out/, the export tests
 # and the contract with the real site-shell (needs a checkout of
-# akshayDev17/site-themes, and Google Chrome for the hydration check)
+# akshaydev17-portfolio-apps/site-themes, and Google Chrome for the hydration check)
 cd frontend && npm run test:worker
 cd frontend && npm run build && npm run test:export && SITE_THEMES_DIR=../../site-themes npm run test:shell
 
@@ -266,7 +266,7 @@ cd frontend && npm run build && npm run test:export && SITE_THEMES_DIR=../../sit
 cd frontend && NEXT_PUBLIC_API_BASE= npm run build && npm run test:layout && npm run test:controls
 ```
 
-The shared site theme comes only from site-shell (`akshayDev17/site-themes`,
+The shared site theme comes only from site-shell (`akshaydev17-portfolio-apps/site-themes`,
 `shell/`); the app bundles no theme code. In production `worker.js` passes every
 HTML page through its `compose()` over the `SHELL` service binding, which adds
 the theme's boot script and tokens to `<head>` and loads the script that
